@@ -16,7 +16,16 @@
 
         const result = confirm("Do you want to submit the information?");
         console.log(result)
-    </script>
+
+        if (result) {
+         alert("Information Confirmed!\n" +
+          "Name: " + Name +
+          "\nAge: " + Age +
+          "\nCity: " + City);
+     } else {
+      alert("Information not saved!");  
+    }
+   </script>
     
 </body>
 </html>
