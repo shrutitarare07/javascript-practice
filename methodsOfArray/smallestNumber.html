@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smallest Number of an Array</title>
+</head>
+
+<body>
+    <script>
+        const data = [8, 60, 50, 98, 76, 64, 43, 90]
+        let smallest = data[0]
+        for (let i = 1; i < data.length; i++) {
+            if (data[i] < smallest) {
+                data[i] = smallest
+            }
+        }
+        console.log(`smallest number is: ${smallest}`);
+    </script>
+
+</body>
+
+</html>
